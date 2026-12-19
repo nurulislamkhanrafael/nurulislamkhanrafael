@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **nurulislamkhanrafael/nurulislamkhanrafael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -29,19 +29,7 @@ I'm a student passionate about Web Development and Technology. I'm currently lea
 - 🎯 My goal is to become a Professional Web Developer.
 - 📍 Based in Bangladesh.
 
-### 🛠️ Skills & Technologies
 
-- HTML5
-- CSS3
-- JavaScript
-- Git & GitHub
-- Responsive Web Design
-
-### 📂 My Projects
-
-Here you can explore my web development projects and learning journey.
-
-### 📫 Connect With Me
 
 - GitHub: https://github.com/nurulislamkhanrafael
 
