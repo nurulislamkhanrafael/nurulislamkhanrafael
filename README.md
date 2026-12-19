@@ -14,3 +14,37 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi 👋, I'm Nurul Islam Khan
+
+### 🚀 A Learning Web Developer
+
+Welcome to my GitHub Profile!
+
+I'm a student passionate about Web Development and Technology. I'm currently learning how to build modern, responsive and user-friendly websites.
+
+### 👨‍💻 About Me
+- 🎓 I'm a College Student.
+- 🌱 Currently learning HTML, CSS & JavaScript.
+- 💻 Interested in Frontend Web Development.
+- 🎯 My goal is to become a Professional Web Developer.
+- 📍 Based in Bangladesh.
+
+### 🛠️ Skills & Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- Responsive Web Design
+
+### 📂 My Projects
+
+Here you can explore my web development projects and learning journey.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/nurulislamkhanrafael
+
+---
+
+⭐ Thanks for visiting my profile!
